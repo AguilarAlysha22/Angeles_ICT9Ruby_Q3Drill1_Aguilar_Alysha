@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JavaScript Drill 1</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial;
+            background-color: #f2f2f2;
+            font-size: large;
+
+            position: absolute;
+            top: 39%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .box {
+            background-color: white;
+            padding: 20px;
+            width: 600px;
+            border: 5px solid #ccc;
+            border-radius: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box" id="output"></div>
+
+<script>
+    // String
+    let title1 = "Addition";
+    let title2 = "Subtraction";
+    let title3 = "Multiplication";
+    let title4 = "Division";
+
+    // Number
+    let num1 = 18;
+    let num2 = 51;
+    let var1 = 27;
+    let var2 = 8;
+    let factor1 = 40;
+    let factor2 = 67;
+    let value1 = 110;
+    let value2 = 2;
+
+    // Calculating
+    let sum = (num1 + num2);
+    let diff = (var1 - var2);
+    let prod = (factor1*factor2)
+    let quot = (value1/value2)
+
+    document.getElementById("output").innerHTML =
+        "<h2>Basic Calculator Display</h2>" +
+        "<strong>" + title1 + "</strong><br>" +
+         num1 + " + " + num2 + " = " + sum + "<br><br>" +
+        "<strong>" + title2 + "</strong><br>" +
+         var1 + " - " + var2 + " = " + diff + "<br><br>" +
+        "<strong>" + title3 + "</strong><br>" +
+         factor1 + " * " + factor2 + " = " + prod + "<br><br>" +
+        "<strong>" + title4 + "</strong><br>" +
+         value1 + " / " + value2 + " = " + quot + "<br><br>" 
+
+</script>
+
+</body>
+</html>
